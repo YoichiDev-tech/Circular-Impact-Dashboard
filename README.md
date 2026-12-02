@@ -1,70 +1,40 @@
-# Title
+# Circular Impact Dashboard
 
-Circular Impact Dashboard
+A lightweight circular-economy operations prototype built with React, TypeScript, Vite and Tailwind CSS.
 
-## Screenshot
+## Current MVP scope
 
-## Description
+- Dashboard concept with sample KPIs, material composition, waste trend and operational insights.
+- Multi-location waste estimator with validated inputs, add/remove/clear actions and browser-local persistence.
+- Indicative monthly waste, diversion and CO₂e estimates with visible model assumptions.
+- Responsive layout and keyboard-visible focus states.
 
-The **Circular Impact Dashboard** is a lightweight **prototype** designed to demonstrate how a recycling or waste‑management company could visualize its operational and sustainability data in a clear, modern, and actionable way.
+## Run locally
 
-This prototype focuses on reducing repetitive manual tasks, improving client reporting, and helping agencies communicate circular‑economy impact more effectively.  
-It is **not** a full product — only a visual and functional concept built for demo purposes.
+```bash
+npm install
+npm run dev
+```
 
-## Current Version
+Production build and lint checks:
 
-**v0.1 — Prototype Skeleton**
+```bash
+npm run build
+npm run lint
+```
 
-- Basic layout and navigation  
-- KPI cards  
-- Material breakdown chart  
-- Waste trend chart  
-- Insights section  
-- Mock data only  
-- No backend or real calculations  
+## Important limitations
 
-## Features
+This is a demonstrator, not a verified environmental accounting product. Dashboard figures are illustrative sample data. Estimator outputs are heuristic planning estimates based on employee count and selected waste profile; they are not measured results, audited emissions calculations, or suitable for regulatory claims. Estimator data is stored in the current browser only and is not synced between users or devices.
 
-- **KPI Overview**  
-  Snapshot of CO2 savings, recycling rate, contamination rate, and circularity score.
+Before commercial deployment, define the target customer and reporting methodology, validate calculation factors with qualified domain sources, add authenticated multi-tenant storage and role-based access, implement data import/export and audit history, and complete security, accessibility and end-to-end testing.
 
-- **Material Breakdown Visualization**  
-  Simple bar‑style representation of waste composition.
+## Technology
 
-- **Waste Trend Chart**  
-  Lightweight SVG line chart showing monthly waste fluctuations.
-
-- **Insights Feed**  
-  Highlights key opportunities, issues, and trends.
-
-- **Reusable Structure**  
-  Built to be adapted for any waste or recycling agency.
-
-## Tech Stack
-
-- React (TypeScript)  
-- Vite  
-- TailwindCSS v4  
-- Mock data (no backend)  
-- Modular component architecture  
-
-## Future Improvements
-
-- Add dynamic demo data loading  
-- Add agency‑specific branding options  
-- Add interactive filters (site, material, date range)  
-- Add exportable reports (PDF/CSV)  
-- Add integration with the Multi‑Site Estimator prototype  
-- Add contamination‑sorting game module  
-- Add animations and transitions for charts  
-
-## Bugs (on current commit)
-
-- InsightsList import path may need correction  
-- No responsive tweaks for very small screens  
-- Charts use placeholder logic and may distort with extreme values  
-- No error handling in forms or mock data  
-- Navbar not yet integrated into all pages  
+- React 19 and TypeScript
+- Vite
+- Tailwind CSS v4
+- React Router
 
 ## Author
 
